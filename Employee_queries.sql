@@ -161,5 +161,6 @@ SELECT * FROM project_4.project_4_shema.employee_analysis;
 
 
 
+
 ---Q20.quey the employee_analysis table
 SELECT * FROM project_4.project_4_shema.employee_analysis;
